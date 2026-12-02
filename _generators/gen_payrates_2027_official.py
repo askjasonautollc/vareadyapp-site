@@ -29,8 +29,11 @@ NEW = {r["rating_pct"]: r for r in load("compensation_rates_2027.json")}
 SMC_OLD = {s["smc_level"]: s for s in load("smc_rates.json")}
 SMC_NEW = load("smc_rates_2027.json")
 META = load("pay_2027_meta.json")
-for k in ("va_published", "va_url", "law", "law_url", "modified"):
+for k in ("va_published", "va_url", "modified"):
     assert META.get(k), f"pay_2027_meta.json is missing {k}"
+# The COLA act is cited only once confirmed; blank leaves the line out.
+LAW_LINE = (f'<br><a href="{esc(META["law_url"])}">{esc(META["law"])}</a>'
+            if META.get("law") and META.get("law_url") else "")
 
 live = open(os.path.join(SITE, "va-disability-pay-rates.html")).read()
 style = re.search(r"<style>.*?</style>", live, re.S).group(0)
@@ -151,7 +154,7 @@ page = f"""<!DOCTYPE html>
         <h2>Questions</h2>
         {faq_html}
         <h2>Sources</h2>
-        <p><a href="{esc(META['va_url'])}">VA.gov, veterans disability compensation rates ({esc(META['va_published'])})</a><br><a href="{esc(META['law_url'])}">{esc(META['law'])}</a><br><a href="https://www.ssa.gov/news/en/press/releases/2026-10-14.html">Social Security Administration, 3.6 percent benefit increase for 2027 (October 14, 2026)</a></p>
+        <p><a href="{esc(META['va_url'])}">VA.gov, veterans disability compensation rates ({esc(META['va_published'])})</a>{LAW_LINE}<br><a href="https://www.ssa.gov/news/en/press/releases/2026-10-14.html">Social Security Administration, 3.6 percent benefit increase for 2027 (October 14, 2026)</a></p>
     </article>
     {btns}
     {cta}

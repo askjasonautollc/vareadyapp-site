@@ -444,7 +444,7 @@
   "benefits-by-rating": [
     {
       "q": "How much is VA disability pay at 10%, 30%, 50%, 70%, and 100%?",
-      "a": "For a veteran with no dependents, 2026 monthly rates effective December 1, 2025, are $180.42 at 10%, $552.47 at 30%, $1,132.90 at 50%, $1,808.45 at 70%, and $3,938.58 at 100%. Rates rise with dependents starting at 30%.",
+      "a": "For a veteran with no dependents, 2027 monthly rates effective December 1, 2026, are $186.92 at 10%, $572.36 at 30%, $1,173.68 at 50%, $1,873.55 at 70%, and $4,080.37 at 100%. Rates rise with dependents starting at 30%.",
       "source": "https://www.va.gov/disability/compensation-rates/veteran-rates/",
       "source_title": "Current Veterans disability compensation rates (VA.gov)"
     },
@@ -756,7 +756,7 @@
     },
     {
       "q": "Is SMC-K added on top of my regular compensation?",
-      "a": "Yes. VA adds SMC-K, $139.87 a month in 2026, to your basic compensation for any rating from 0% to 100%, and to SMC basic rates except O, Q, and R. You can receive 1 to 3 SMC-K awards.",
+      "a": "Yes. VA adds SMC-K, $144.91 a month in 2027, to your basic compensation for any rating from 0% to 100%, and to SMC basic rates except O, Q, and R. You can receive 1 to 3 SMC-K awards.",
       "source": "https://www.va.gov/disability/compensation-rates/special-monthly-compensation-rates/",
       "source_title": "Current special monthly compensation rates (VA.gov)"
     },
@@ -779,8 +779,8 @@
       "source_title": "Current special monthly compensation rates (VA.gov)"
     },
     {
-      "q": "How much is SMC in 2026?",
-      "a": "For a veteran with no dependents, rates effective December 1, 2025, include $4,408.53 for SMC-S, $4,900.83 for SMC-L, and $6,152.64 for SMC-N. Higher amounts apply with dependents, and levels L through S each have their own basic rate.",
+      "q": "How much is SMC in 2027?",
+      "a": "For a veteran with no dependents, rates effective December 1, 2026, include $4,567.24 for SMC-S, $5,077.26 for SMC-L, and $6,374.14 for SMC-N. Higher amounts apply with dependents, and levels L through S each have their own basic rate.",
       "source": "https://www.va.gov/disability/compensation-rates/special-monthly-compensation-rates/",
       "source_title": "Current special monthly compensation rates (VA.gov)"
     },

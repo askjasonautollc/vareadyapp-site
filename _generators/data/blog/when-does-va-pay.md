@@ -1,11 +1,11 @@
 ---
-title: When the VA pays you: effective dates, Intent to File and back pay
+title: When does VA pay? Your first check, payment dates and back pay
 slug: when-does-va-pay
 category: Claims strategy
 date: 2026-06-20
 author: Jason, CW2 (Ret), 131A
 author_url: /founders.html
-excerpt: How your effective date, an Intent to File and back pay set when VA money starts, and why your first check lands when it does.
+excerpt: Approved in February, first deposit in April: why your first VA check comes later than you expect, how your effective date sets back pay, and what an Intent to File protects.
 image: /img/blog/when-does-va-pay.png
 image_alt: "Graphic reading: When does the VA pay you? Effective dates, Intent to File and back pay."
 ---
