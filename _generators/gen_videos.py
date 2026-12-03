@@ -77,7 +77,7 @@ TOPICS = [
         "h2": "Combined rating math",
         "copy": "VA does not add your ratings together. It applies each one to whatever is left of you after the last, which is why 50% and 30% comes out at 70% and not 80%. Once you see the order the math runs in, your own rating decision stops looking like a typo.",
         "links": [("Combined rating calculator", "/va-disability-calculator.html"),
-                  ("2026 pay rates by rating", "/va-disability-pay-rates.html")],
+                  ("2027 pay rates by rating", "/va-disability-pay-rates.html")],
     },
     {
         "id": "cp-exams",

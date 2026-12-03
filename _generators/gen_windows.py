@@ -31,7 +31,7 @@ desc = ("VA Ready for Windows is a free VA disability calculator and claim organ
 
 features = [
  ("Know your rating",
-  "See your combined rating with real VA math, including the bilateral factor, and your estimated monthly pay. Each of 765 conditions carries its full 38 CFR rating criteria, so you know what the examiner measures. TDIU and SMC calculators show what each would change."),
+  "See your combined rating with real VA math, including the bilateral factor, and your estimated monthly pay at the 2027 VA rates. Each of 765 conditions carries its full 38 CFR rating criteria, so you know what the examiner measures. TDIU and SMC calculators show what each would change."),
  ("Keep your claim in one place",
   "Import every document into your Claim File. Each gets a label that matches the VA's own document types, a date and the condition it supports, and your evidence checklist ticks itself. Drag and drop files, or save them to the VA Ready Documents folder and they import on their own."),
  ("Ready for VA",
@@ -71,7 +71,7 @@ ld = [
    {"@type":"ListItem","position":2,"name":"VA Ready for Windows","item":CANON}]},
  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"VA Ready for Windows","alternateName":"VA Ready",
   "description":desc,"operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication",
-  "applicationSubCategory":"VA disability claim tools","softwareVersion":"3.0.1","url":CANON,"downloadUrl":MS,"installUrl":MS,
+  "applicationSubCategory":"VA disability claim tools","softwareVersion":"3.4.0","url":CANON,"downloadUrl":MS,"installUrl":MS,
   "image":"https://vareadyapp.com/logo.png","screenshot":"https://vareadyapp.com/img/windows-my-claim.jpg",
   "datePublished":PUBLISHED,"publisher":{"@type":"Organization","name":"JDL Software LLC","url":"https://vareadyapp.com/"},
   "offers":{"@type":"Offer","price":"0.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}},

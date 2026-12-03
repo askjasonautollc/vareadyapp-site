@@ -34,7 +34,7 @@ desc = ("Vet Ready is the free VA disability calculator and claim app for Androi
 
 features = [
  ("Know your rating",
-  "See your combined rating with real VA math, including the bilateral factor, and your estimated monthly pay. Each of 765 conditions carries its full 38 CFR rating criteria, so you know what the examiner measures. TDIU and SMC show what each would change."),
+  "See your combined rating with real VA math, including the bilateral factor, and your estimated monthly pay at the 2027 VA rates. Each of 765 conditions carries its full 38 CFR rating criteria, so you know what the examiner measures. TDIU and SMC show what each would change."),
  ("Find conditions by what you did",
   "Wear and Tear lists 226 things you did in service, from rucking and kicking in doors to flight decks and Camp Lejeune. Mark what you did and the linked conditions gather into one list, each with the studies behind it and the records that prove you did it."),
  ("Try a claim without touching yours",
@@ -77,7 +77,7 @@ ld = [
    {"@type":"ListItem","position":2,"name":"Vet Ready for Android","item":CANON}]},
  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Vet Ready","alternateName":["VA Ready for Android","Vet Ready app"],
   "description":desc,"operatingSystem":"Android 8.0 or later","applicationCategory":"UtilitiesApplication",
-  "applicationSubCategory":"VA disability claim tools","softwareVersion":"3.3.0","url":CANON,"downloadUrl":PLAY,"installUrl":PLAY,
+  "applicationSubCategory":"VA disability claim tools","softwareVersion":"3.4.0","url":CANON,"downloadUrl":PLAY,"installUrl":PLAY,
   "image":"https://vareadyapp.com/logo.png","screenshot":"https://vareadyapp.com/img/android-my-claim.jpg",
   "datePublished":PUBLISHED,"publisher":{"@type":"Organization","name":"JDL Software LLC","url":"https://vareadyapp.com/"},
   "offers":{"@type":"Offer","price":"0.00","priceCurrency":"USD","availability":"https://schema.org/InStock"}},
