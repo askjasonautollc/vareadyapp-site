@@ -221,7 +221,9 @@ def state_page(sc):
 <title>{esc(sn)} veterans benefits (2026) for disabled veterans | VA Ready</title>
 <meta name="description" content="{esc(desc)}">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#0a0f1a">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0f1a">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F3F5F9">
+<meta name="color-scheme" content="dark light">
 <link rel="canonical" href="{canon}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="VA Ready">
@@ -235,6 +237,7 @@ def state_page(sc):
 <script type="application/ld+json">{bc_ld}</script>
 <script type="application/ld+json">{art_ld}</script>
 <style>{CSS}</style>
+<link rel="stylesheet" href="/theme.css">
 </head>
 <body>
 {NAV}
@@ -299,7 +302,9 @@ def hub():
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Veterans benefits by state (2026): property tax, education and more | VA Ready</title>
 <meta name="description" content="{esc(desc)}">
-<meta name="robots" content="index, follow, max-image-preview:large"><meta name="theme-color" content="#0a0f1a">
+<meta name="robots" content="index, follow, max-image-preview:large"><meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0f1a">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F3F5F9">
+<meta name="color-scheme" content="dark light">
 <link rel="canonical" href="https://vareadyapp.com/states.html">
 <meta property="og:type" content="website"><meta property="og:site_name" content="VA Ready">
 <meta property="og:title" content="Veterans benefits by state"><meta property="og:description" content="{esc(desc)}">
@@ -309,6 +314,7 @@ def hub():
 <script type="application/ld+json">{bc}</script>
 <script type="application/ld+json">{items}</script>
 <style>{CSS}</style>
+<link rel="stylesheet" href="/theme.css">
 </head>
 <body>
 {NAV}

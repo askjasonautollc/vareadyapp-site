@@ -10,7 +10,10 @@
     <meta name="keywords" content="VA disability calculator, VA rating calculator, VA back pay calculator, VA retro pay estimator, veteran benefits app, PACT Act presumptive, VA claim filing, MOS conditions, Camp Lejeune, burn pit registry, VA Ready, Vet Ready">
     <meta name="author" content="JDL Software LLC">
     <meta name="robots" content="index, follow, max-image-preview:large">
-    <meta name="theme-color" content="#0F1726">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0F1726">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F3F5F9">
+    <meta name="color-scheme" content="dark light">
+    <link rel="preload" as="image" href="img/hero-poster.jpg" fetchpriority="high">
     <link rel="canonical" href="https://vareadyapp.com/">
 
     <!-- Open Graph -->
@@ -228,7 +231,10 @@
         img { max-width: 100%; }
         a { color: var(--t1); text-decoration: underline; text-decoration-color: rgba(242,244,248,0.35); text-underline-offset: 3px; }
         a:hover { text-decoration-color: var(--t1); }
-        a:focus-visible, .nav-toggle-cb:focus-visible + .nav-burger { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
+        button, select, summary, label[for], .btn { cursor: pointer; }
+        .hero-pause { display: block; margin: 10px auto 0; min-height: 44px; padding: 0 16px; border: 0; border-radius: 12px; background: var(--s2); color: var(--t1); font: inherit; font-size: 14px; font-weight: 600; }
+        .hero-pause:hover { background: var(--s1); }
+        a:focus-visible, button:focus-visible, select:focus-visible, .btn:focus-visible, .nav-toggle-cb:focus-visible + .nav-burger { outline: 2px solid var(--gold-text, var(--gold)); outline-offset: 3px; border-radius: 4px; }
         strong { font-weight: 650; color: var(--t1); }
 
         .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
@@ -473,6 +479,7 @@
             *, *::before, *::after { animation: none !important; transition: none !important; }
         }
     </style>
+<link rel="stylesheet" href="/theme.css">
 </head>
 <body>
     <nav>
@@ -483,15 +490,11 @@
         <input type="checkbox" id="navToggle" class="nav-toggle-cb">
         <label for="navToggle" class="nav-burger" aria-label="Open menu">&#9776;</label>
         <div class="nav-links">
-            <a href="features.html">Features</a>
             <a href="va-disability-calculator.html">Calculator</a>
             <a href="conditions.html">Conditions</a>
-            <a href="mos.html">MOS</a>
             <a href="va-disability-pay-rates.html">Pay Rates</a>
-            <a href="federal-benefits.html">Federal Benefits</a>
-            <a href="guides.html">Guides</a>
-            <a href="blog.html">Blog</a>
             <a href="find-a-vso.html">Find a VSO</a>
+            <a href="guides.html">Guides</a>
             <a href="#download" class="nav-cta">Download</a>
         </div>
     </nav>
@@ -503,8 +506,8 @@
         <div class="wrap hero-grid">
             <div>
                 <h1>Know your combined VA rating before you file.</h1>
-                <p class="lede">VA Ready estimates your combined VA disability rating, shows the 38 CFR criteria behind each condition with Pro, and keeps your evidence organized until you file.</p>
-                <ul class="proof" aria-label="Ratings and downloads"><li><strong>4.8</strong> on the App Store, 800+ ratings</li><li><strong>4.7</strong> on Google Play</li><li><strong>53,000+</strong> downloads</li></ul>
+                <p class="lede">VA Ready estimates your combined VA disability rating, shows the 38 CFR criteria behind each condition with Pro, and keeps your evidence organized until you file. Your data stays on your device.</p>
+                <ul class="proof" aria-label="Ratings and downloads"><li><strong>4.8</strong> on the App Store, 800+ ratings</li><li><strong>4.7</strong> on Google Play</li><li><strong>53,000+</strong> downloads across all three stores</li></ul>
                 <div class="btn-row">
                     <a href="https://apps.apple.com/app/id6761733758" class="btn btn-gold">
                         <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
@@ -531,20 +534,10 @@
                     <p class="tryit-share"><button type="button" id="tryit-share" class="btn btn-quiet">Send this calculator to a buddy</button> <span id="tryit-shared" aria-live="polite"></span></p>
                     <p class="tryit-fine">This is the basic version: it combines up to four ratings the way 38 CFR 4.25 does, with no bilateral factor and no pay. The <a href="va-disability-calculator.html">free web calculator</a> adds the bilateral factor, 2027 pay and the criteria behind each rating. The <a href="#download">app</a> is the full calculator, with your whole claim, What-If and your evidence in one place. An estimate, not a decision.</p>
                 </form>
-                <p class="hero-web">On a PC? <a href="va-disability-app-for-windows.html">VA Ready for Windows</a> is on the Microsoft Store.</p>
-                <p class="hero-web">2027 VA pay rates are out, up 3.6%: <a href="va-disability-pay-rates-2027.html">see the 2027 tables</a>. The app already estimates your pay at the 2027 rates.</p>
-                <p class="hero-for">For every branch and component: Army, Navy, Air Force, Marine Corps, Coast Guard, Space Force, Guard and Reserve. <a href="mos.html">Start with your job code</a></p>
-                <p class="hero-facts">Your data stays on your device.</p>
-                <div class="hero-names">
-                    <span class="icons">
-                        <img src="logo.png" alt="VA Ready app icon on iOS App Store" width="40" height="40">
-                        <img src="logo1.png" alt="Vet Ready app icon on Google Play" width="40" height="40">
-                    </span>
-                    <p>One app with two names: VA Ready on iPhone, iPad, Mac and Windows, <a href="va-disability-app-for-android.html">Vet Ready on Android</a>. It runs natively on Mac and Windows and fills the screen on iPad and Android tablets.</p>
-                </div>
             </div>
             <figure class="hero-shot">
                 <div class="phone"><video id="hero-video" poster="img/hero-poster.jpg" width="720" height="1498" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording of VA Ready: a 50 percent combined rating becomes 70 percent after an irritable bowel syndrome rating of 30 percent is added, with the estimated monthly payment rising from $1,273 to $1,948."><source src="img/hero.webm" type="video/webm"><source src="img/hero.mp4" type="video/mp4"><img src="img/v3-rating.jpg" alt="VA Ready 3.0 My Claim screen showing a 90 percent projected combined rating, an estimated monthly payment and the five ratings entered." width="600" height="1304"></video></div>
+                <button type="button" class="hero-pause" id="hero-pause" aria-controls="hero-video">Pause video</button>
             </figure>
         </div>
     </section>
@@ -558,52 +551,10 @@
         </div>
     </section>
 
-    <section class="sec" id="how-to" aria-labelledby="ht-h">
-        <div class="wrap">
-            <h2 id="ht-h">Start from where you are in your claim</h2>
-            <p class="lede">Each guide shows the steps in the app with screenshots, and answers the questions veterans ask about that situation, citing the regulation or VA page behind each answer.</p>
-            <ul class="howto-list"><li><a href="how-to/claim-denied.html">My claim was denied</a></li><li><a href="how-to/rating-increase.html">Going for a rating increase</a></li><li><a href="how-to/cp-exam-prep.html">C&amp;P exam coming up</a></li><li><a href="how-to/what-to-claim.html">What to claim from my job</a></li><li><a href="how-to/toxic-exposures.html">PACT Act and toxic exposures</a></li><li><a href="how-to/wear-and-tear.html">Wear and tear from what I did</a></li><li><a href="how-to/secondary-conditions.html">Secondary conditions</a></li><li><a href="how-to/back-pay.html">Estimate my back pay</a></li><li><a href="how-to/tdiu.html">Can't work: TDIU</a></li><li><a href="how-to/rating-reduction.html">VA proposed a reduction</a></li><li><a href="how-to/benefits-by-rating.html">Benefits at my rating</a></li><li><a href="how-to/find-vso.html">Find a free VSO</a></li></ul>
-            <a class="more" href="features.html">Every feature and how to use it &rarr;</a>
-        </div>
-    </section>
-
-    <section class="sec" id="calculator">
-        <div class="wrap">
-            <h2>See the 38 CFR criteria behind each rating</h2>
-            <p class="lede">With Pro, VA Ready shows the 38 CFR break points for all 765 conditions, each cross-referenced to its diagnostic code, so you can see why a condition sits at 30 and not 50, using the same criteria your rater reads.</p>
-
-            <div class="figs-2 crit-pair">
-                <figure class="tablet">
-                    <picture><source media="(max-width: 720px)" srcset="img/home-crit-crop-m.webp" type="image/webp"><source media="(max-width: 720px)" srcset="img/home-crit-crop-m.jpg"><source srcset="img/home-crit-crop.webp" type="image/webp"><img src="img/home-crit-crop.jpg" alt="VA Ready on iPad, Pro view: the 38 CFR 4.130 rating criteria for PTSD, diagnostic code 9411, listing the 0, 10, 30, 50, 70 and 100 percent break points in full with 70 percent selected." width="900" height="775" loading="lazy" decoding="async"></picture>
-                    <figcaption><strong>Rating criteria for PTSD.</strong> 38 CFR 4.130, every level quoted in full. This is the language your rater applies to your file.</figcaption>
-                </figure>
-                <figure class="tablet hide-m-fig">
-                    <picture><source srcset="img/home-comb-crop.webp" type="image/webp"><img src="img/home-comb-crop.jpg" alt="VA Ready on iPad showing a 100 percent combined rating, an estimated $4,428.10 a month, and each step of how the VA combined five conditions under 38 CFR 4.25, from 70 percent up to 96 and rounded to 100." width="900" height="745" loading="lazy" decoding="async"></picture>
-                    <figcaption><strong>The combined rating, step by step.</strong> Each combine step is shown and cited, with the bilateral factor when it applies.</figcaption>
-                </figure>
-            </div>
-
-            <p class="fine">This is an educational tool. It shows you the criteria and does the math. It does not predict what the VA will award you.</p>
-
-            <h3 style="margin-top: 36px;">Building your claim in the app</h3>
-            <ul class="ticks">
-                <li>Your estimated monthly pay uses the VA&rsquo;s 2027 rates, up 3.6%, and counts your spouse, children and dependent parents.</li>
-                <li>Add conditions from the 21 most-claimed list or search the VA&rsquo;s full rating schedule.</li>
-                <li>Going for an increase on a rated condition? Move it to your new claim and its symptom log, notes, exam answers and evidence come with it. Each condition holds up to 1,000 characters of notes.</li>
-                <li>The bilateral factor applies on its own for paired extremity conditions under 38 CFR 4.26. Eye and ear conditions stay single, with no left and right split.</li>
-                <li>What-If stacks a possible claim, such as a 30% secondary condition, onto your rating with the same rating engine and shows the new combined rating and payment.</li>
-                <li>Most Special Monthly Compensation levels replace your schedular rate. SMC-K adds on top.</li>
-            </ul>
-            <div class="btn-row" style="margin-top: 20px;">
-                <a href="va-disability-calculator.html" class="btn btn-quiet">Open the free calculator in your browser</a>
-            </div>
-        </div>
-    </section>
-
     <!-- RATINGS + REVIEWS, BOTH STORES -->
     <section class="sec band" id="reviews">
         <div class="wrap">
-            <h2>Ratings and reviews</h2>
+            <h2>What veterans say in the stores</h2>
             <div class="score">
                 <span class="num">4.8</span>
                 <p>out of 5 on the App Store from 800+ ratings, and 4.7 from 140 ratings on Google Play</p>
@@ -653,10 +604,53 @@
         </div>
     </section>
 
+    <section class="sec" id="how-to" aria-labelledby="ht-h">
+        <div class="wrap">
+            <h2 id="ht-h">Start from where you are in your claim</h2>
+            <p class="lede">Each guide shows the steps in the app with screenshots, and answers the questions veterans ask about that situation, citing the regulation or VA page behind each answer.</p>
+            <ul class="howto-list"><li><a href="how-to/claim-denied.html">My claim was denied</a></li><li><a href="how-to/rating-increase.html">Going for a rating increase</a></li><li><a href="how-to/cp-exam-prep.html">C&amp;P exam coming up</a></li><li><a href="how-to/what-to-claim.html">What to claim from my job</a></li><li><a href="how-to/toxic-exposures.html">PACT Act and toxic exposures</a></li><li><a href="how-to/wear-and-tear.html">Wear and tear from what I did</a></li><li><a href="how-to/secondary-conditions.html">Secondary conditions</a></li><li><a href="how-to/back-pay.html">Estimate my back pay</a></li><li><a href="how-to/tdiu.html">Can't work: TDIU</a></li><li><a href="how-to/rating-reduction.html">VA proposed a reduction</a></li><li><a href="how-to/benefits-by-rating.html">Benefits at my rating</a></li><li><a href="how-to/find-vso.html">Find a free VSO</a></li></ul>
+            <a class="more" href="features.html">Every feature and how to use it &rarr;</a>
+        </div>
+    </section>
+
+    <section class="sec" id="calculator">
+        <div class="wrap">
+            <h2>See the 38 CFR criteria behind each rating</h2>
+            <p class="lede">With Pro, VA Ready shows the 38 CFR break points for all 765 conditions, each cross-referenced to its diagnostic code, so you can see why a condition sits at 30 and not 50, using the same criteria your rater reads.</p>
+
+            <div class="figs-2 crit-pair">
+                <figure class="tablet">
+                    <picture><source media="(max-width: 720px)" srcset="img/home-crit-crop-m.webp" type="image/webp"><source media="(max-width: 720px)" srcset="img/home-crit-crop-m.jpg"><source srcset="img/home-crit-crop.webp" type="image/webp"><img src="img/home-crit-crop.jpg" alt="VA Ready on iPad, Pro view: the 38 CFR 4.130 rating criteria for PTSD, diagnostic code 9411, listing the 0, 10, 30, 50, 70 and 100 percent break points in full with 70 percent selected." width="900" height="775" loading="lazy" decoding="async"></picture>
+                    <figcaption><strong>Rating criteria for PTSD.</strong> 38 CFR 4.130, every level quoted in full. This is the language your rater applies to your file.</figcaption>
+                </figure>
+                <figure class="tablet hide-m-fig">
+                    <picture><source srcset="img/home-comb-crop.webp" type="image/webp"><img src="img/home-comb-crop.jpg" alt="VA Ready on iPad showing a 100 percent combined rating, an estimated $4,428.10 a month, and each step of how the VA combined five conditions under 38 CFR 4.25, from 70 percent up to 96 and rounded to 100." width="900" height="745" loading="lazy" decoding="async"></picture>
+                    <figcaption><strong>The combined rating, step by step.</strong> Each combine step is shown and cited, with the bilateral factor when it applies.</figcaption>
+                </figure>
+            </div>
+
+            <p class="fine">This is an educational tool. It shows you the criteria and does the math. It does not predict what the VA will award you.</p>
+
+            <h3 style="margin-top: 36px;">Building your claim in the app</h3>
+            <ul class="ticks">
+                <li>Your estimated monthly pay uses the VA&rsquo;s <a href="va-disability-pay-rates-2027.html">2027 rates</a>, up 3.6%, and counts your spouse, children and dependent parents.</li>
+                <li>Add conditions from the 21 most-claimed list or search the VA&rsquo;s full rating schedule.</li>
+                <li>Going for an increase on a rated condition? Move it to your new claim and its symptom log, notes, exam answers and evidence come with it. Each condition holds up to 1,000 characters of notes.</li>
+                <li>The bilateral factor applies on its own for paired extremity conditions under 38 CFR 4.26. Eye and ear conditions stay single, with no left and right split.</li>
+                <li>What-If stacks a possible claim, such as a 30% secondary condition, onto your rating with the same rating engine and shows the new combined rating and payment.</li>
+                <li>Most Special Monthly Compensation levels replace your schedular rate. SMC-K adds on top.</li>
+            </ul>
+            <div class="btn-row" style="margin-top: 20px;">
+                <a href="va-disability-calculator.html" class="btn btn-quiet">Open the free calculator in your browser</a>
+            </div>
+        </div>
+    </section>
+
     <!-- SERVICE HISTORY, CLAIM INTEL, EXPOSURES -->
     <section class="sec" id="service">
         <div class="wrap">
             <h2>Service history, job and exposures</h2>
+            <p class="hero-for">For every branch and component: Army, Navy, Air Force, Marine Corps, Coast Guard, Space Force, Guard and Reserve. <a href="mos.html">Start with your job code</a></p>
             <p class="lede">Record each period you served with its dates, its component and the MOS you held during it. The VA applies different rules to Active, Reserve and Guard time under 38 CFR 3.6, so each export prints your service history as separate line items.</p>
             <div class="split">
                 <dl class="defs">
@@ -721,7 +715,7 @@
     <!-- FILING -->
     <section class="sec" id="filing">
         <div class="wrap">
-            <h2>Filing</h2>
+            <h2>Know your next step and export what your VSO needs</h2>
             <p class="lede">Based on your separation date, the app tells you where you are in the VA process and what to do next. You still upload on VA.gov yourself, or a free accredited VSO files for you.</p>
             <p class="fine">Missing your service treatment records? <a href="blog/service-treatment-records.html">Here is where to request them.</a></p>
             <div class="figs-2 crit-pair">
@@ -921,7 +915,10 @@
 @keyframes vablink{0%,100%{opacity:1}50%{opacity:.25}}
 .va-ticker__win{flex:1;overflow:hidden;position:relative}
 .va-ticker__track{display:inline-flex;white-space:nowrap;align-items:center;animation:vascroll 80s linear infinite;will-change:transform}
-.va-ticker__win:hover .va-ticker__track{animation-play-state:paused}
+.va-ticker__win:hover .va-ticker__track,.va-ticker__win:focus-within .va-ticker__track,.va-ticker.is-paused .va-ticker__track{animation-play-state:paused}
+.va-ticker__pause{flex:0 0 auto;min-width:44px;min-height:44px;border:0;border-left:1px solid var(--sep,rgba(255,255,255,.07));background:transparent;color:var(--t2,#c8bda5);font:inherit;font-size:13px;font-weight:600;padding:0 14px;cursor:pointer}
+.va-ticker__pause:hover{color:var(--t1,#fff)}
+.va-ticker__pause:focus-visible{outline:2px solid var(--gold-text,#d9a621);outline-offset:-4px}
 @keyframes vascroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .va-ticker__item{display:inline-flex;align-items:center;gap:8px;color:#c8bda5;text-decoration:none;padding:9px 0;margin:0 20px}
 .va-ticker__item:hover{color:#fff}
@@ -929,13 +926,20 @@
 .va-ticker__item .tb.p{background:rgba(217,166,33,.9);color:#1a1205}
 .va-ticker__item .tb.f{background:rgba(52,168,83,.9);color:#06210f}
 @media (max-width:700px){.va-ticker__label span.txt{display:none}}
-@media (prefers-reduced-motion:reduce){.va-ticker__track{animation:none}}
-</style><div class="va-ticker" aria-label="Latest VA rule and policy updates"><a class="va-ticker__label" href="/va-updates.html"><span class="dot"></span><span class="txt">VA Updates</span></a><div class="va-ticker__win"><div class="va-ticker__track"><a class="va-ticker__item" href="/va-updates.html"><span class="tb p">Proposed</span>Streamlining the Application Process for Grants for Adaptive Sports…</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb p">Proposed</span>Veteran Readiness and Employment Program: Update to Reduced Work…</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb p">Proposed</span>Nondiscrimination in Federally-Assisted Programs of the Department of…</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb f">Final</span>Rescission of Interim Final Rule, Evaluative Rating: Impact of Medication</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb f">Final</span>Evaluative Rating: Impact of Medication</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb f">Final</span>Clarification of VA&#x27;s Processing of Survivors Benefits Claims</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb p">Proposed</span>Eliminating the Requirement for Laparoscopy To Establish Service…</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb p">Proposed</span>Objective Evidence of Pain for Painful Scars Under DC 7804</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb f">Final</span>Presumptive Service Connection for Leukemias, Multiple Myelomas,…</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb f">Final</span>Presumptive Service Connection for Bladder, Ureter, and Related…</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb p">Proposed</span>Streamlining the Application Process for Grants for Adaptive Sports…</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb p">Proposed</span>Veteran Readiness and Employment Program: Update to Reduced Work…</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb p">Proposed</span>Nondiscrimination in Federally-Assisted Programs of the Department of…</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb f">Final</span>Rescission of Interim Final Rule, Evaluative Rating: Impact of Medication</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb f">Final</span>Evaluative Rating: Impact of Medication</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb f">Final</span>Clarification of VA&#x27;s Processing of Survivors Benefits Claims</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb p">Proposed</span>Eliminating the Requirement for Laparoscopy To Establish Service…</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb p">Proposed</span>Objective Evidence of Pain for Painful Scars Under DC 7804</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb f">Final</span>Presumptive Service Connection for Leukemias, Multiple Myelomas,…</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb f">Final</span>Presumptive Service Connection for Bladder, Ureter, and Related…</a></div></div></div><!-- VATICKER:END -->
+@media (prefers-reduced-motion:reduce){.va-ticker__track{animation:none}.va-ticker__pause{display:none}}
+</style><div class="va-ticker" aria-label="Latest VA rule and policy updates"><a class="va-ticker__label" href="/va-updates.html"><span class="dot"></span><span class="txt">VA Updates</span></a><div class="va-ticker__win"><div class="va-ticker__track"><a class="va-ticker__item" href="/va-updates.html"><span class="tb p">Proposed</span>Streamlining the Application Process for Grants for Adaptive Sports…</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb p">Proposed</span>Veteran Readiness and Employment Program: Update to Reduced Work…</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb p">Proposed</span>Nondiscrimination in Federally-Assisted Programs of the Department of…</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb f">Final</span>Rescission of Interim Final Rule, Evaluative Rating: Impact of Medication</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb f">Final</span>Evaluative Rating: Impact of Medication</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb f">Final</span>Clarification of VA&#x27;s Processing of Survivors Benefits Claims</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb p">Proposed</span>Eliminating the Requirement for Laparoscopy To Establish Service…</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb p">Proposed</span>Objective Evidence of Pain for Painful Scars Under DC 7804</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb f">Final</span>Presumptive Service Connection for Leukemias, Multiple Myelomas,…</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb f">Final</span>Presumptive Service Connection for Bladder, Ureter, and Related…</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb p">Proposed</span>Streamlining the Application Process for Grants for Adaptive Sports…</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb p">Proposed</span>Veteran Readiness and Employment Program: Update to Reduced Work…</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb p">Proposed</span>Nondiscrimination in Federally-Assisted Programs of the Department of…</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb f">Final</span>Rescission of Interim Final Rule, Evaluative Rating: Impact of Medication</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb f">Final</span>Evaluative Rating: Impact of Medication</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb f">Final</span>Clarification of VA&#x27;s Processing of Survivors Benefits Claims</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb p">Proposed</span>Eliminating the Requirement for Laparoscopy To Establish Service…</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb p">Proposed</span>Objective Evidence of Pain for Painful Scars Under DC 7804</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb f">Final</span>Presumptive Service Connection for Leukemias, Multiple Myelomas,…</a><a class="va-ticker__item" href="/va-updates.html"><span class="tb f">Final</span>Presumptive Service Connection for Bladder, Ureter, and Related…</a></div></div><button type="button" class="va-ticker__pause" aria-pressed="false" onclick="var t=this.parentNode,p=t.classList.toggle('is-paused');this.setAttribute('aria-pressed',p);this.textContent=p?'Play':'Pause'">Pause</button></div><!-- VATICKER:END -->
 
     <section class="sec band cta-section closing">
         <div class="wrap">
             <h2>Download the app</h2>
             <p>Free to download, with no account needed for the free tier.</p>
+                <div class="hero-names">
+                    <span class="icons">
+                        <img src="logo.png" alt="VA Ready app icon on iOS App Store" width="40" height="40">
+                        <img src="logo1.png" alt="Vet Ready app icon on Google Play" width="40" height="40">
+                    </span>
+                    <p>One app with two names: VA Ready on iPhone, iPad, Mac and Windows, <a href="va-disability-app-for-android.html">Vet Ready on Android</a>. It runs natively on Mac and Windows and fills the screen on iPad and Android tablets.</p>
+                </div>
             <div class="btn-row">
                 <a href="https://apps.apple.com/app/id6761733758" class="btn btn-gold">
                     <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
@@ -976,6 +980,7 @@
         </div>
         <p>VA disability calculator and claim organizer for veterans.</p>
         <div class="footer-links">
+            <a href="features.html">Features</a>
             <a href="va-disability-app-for-windows.html">Windows App</a>
             <a href="va-disability-app-for-android.html">Android App</a>
             <a href="va-disability-calculator.html">VA Disability Calculator</a>
@@ -1022,8 +1027,13 @@
   var hv = document.getElementById('hero-video');
   if (hv) {
     var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var hp = document.getElementById('hero-pause');
+    function hpLabel() { if (hp) hp.textContent = hv.paused ? 'Play video' : 'Pause video'; }
+    if (hp) hp.addEventListener('click', function () { if (hv.paused) hv.play(); else hv.pause(); });
+    hv.addEventListener('play', hpLabel); hv.addEventListener('pause', hpLabel);
     if (calm) { hv.removeAttribute('autoplay'); hv.pause(); hv.controls = true; }
     else { var sent = false; hv.addEventListener('playing', function () { if (!sent) { sent = true; ev('hero_video_play'); } }); }
+    hpLabel();
   }
   var f = document.getElementById('tryit'); if (!f) return;
   var out = document.getElementById('tryit-out');

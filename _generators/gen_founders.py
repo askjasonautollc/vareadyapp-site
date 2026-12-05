@@ -117,7 +117,9 @@ PAGE = f'''<!DOCTYPE html>
 <title>{title} | VA Ready</title>
 <meta name="description" content="{esc(desc)}">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#0a0f1a">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0f1a">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F3F5F9">
+<meta name="color-scheme" content="dark light">
 <link rel="canonical" href="{canon}">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="VA Ready">
@@ -131,6 +133,7 @@ PAGE = f'''<!DOCTYPE html>
 <script type="application/ld+json">{json.dumps(bc)}</script>
 <script type="application/ld+json">{json.dumps(aboutpage)}</script>
 <style>{CSS}</style>
+<link rel="stylesheet" href="/theme.css">
 </head>
 <body>
 {NAV}

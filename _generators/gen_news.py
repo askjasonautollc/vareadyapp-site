@@ -118,7 +118,9 @@ def updates_page(docs, generated):
 <title>VA Rule &amp; Policy Updates: Disability, PACT Act &amp; Presumptive Changes | VA Ready</title>
 <meta name="description" content="{esc(desc)}">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#0a0f1a">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0f1a">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F3F5F9">
+<meta name="color-scheme" content="dark light">
 <link rel="canonical" href="https://vareadyapp.com/va-updates.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="VA Ready">
@@ -132,6 +134,7 @@ def updates_page(docs, generated):
 <script type="application/ld+json">{breadcrumb}</script>
 <script type="application/ld+json">{collection}</script>
 <style>{CSS}</style>
+<link rel="stylesheet" href="/theme.css">
 </head>
 <body>
 {NAV}
@@ -154,7 +157,10 @@ TICKER_CSS = """<style>
 @keyframes vablink{0%,100%{opacity:1}50%{opacity:.25}}
 .va-ticker__win{flex:1;overflow:hidden;position:relative}
 .va-ticker__track{display:inline-flex;white-space:nowrap;align-items:center;animation:vascroll 80s linear infinite;will-change:transform}
-.va-ticker__win:hover .va-ticker__track{animation-play-state:paused}
+.va-ticker__win:hover .va-ticker__track,.va-ticker__win:focus-within .va-ticker__track,.va-ticker.is-paused .va-ticker__track{animation-play-state:paused}
+.va-ticker__pause{flex:0 0 auto;min-width:44px;min-height:44px;border:0;border-left:1px solid var(--sep,rgba(255,255,255,.07));background:transparent;color:var(--t2,#c8bda5);font:inherit;font-size:13px;font-weight:600;padding:0 14px;cursor:pointer}
+.va-ticker__pause:hover{color:var(--t1,#fff)}
+.va-ticker__pause:focus-visible{outline:2px solid var(--gold-text,#d9a621);outline-offset:-4px}
 @keyframes vascroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .va-ticker__item{display:inline-flex;align-items:center;gap:8px;color:#c8bda5;text-decoration:none;padding:9px 0;margin:0 20px}
 .va-ticker__item:hover{color:#fff}
@@ -162,8 +168,11 @@ TICKER_CSS = """<style>
 .va-ticker__item .tb.p{background:rgba(217,166,33,.9);color:#1a1205}
 .va-ticker__item .tb.f{background:rgba(52,168,83,.9);color:#06210f}
 @media (max-width:700px){.va-ticker__label span.txt{display:none}}
-@media (prefers-reduced-motion:reduce){.va-ticker__track{animation:none}}
+@media (prefers-reduced-motion:reduce){.va-ticker__track{animation:none}.va-ticker__pause{display:none}}
 </style>"""
+
+# Pause control: the ticker moves for more than 5 seconds, so people need a way to stop it.
+PAUSE_BTN = '<button type="button" class="va-ticker__pause" aria-pressed="false" onclick="var t=this.parentNode,p=t.classList.toggle(\'is-paused\');this.setAttribute(\'aria-pressed\',p);this.textContent=p?\'Play\':\'Pause\'">Pause</button>'
 
 def ticker_block(docs):
     if not docs:
@@ -180,7 +189,7 @@ def ticker_block(docs):
             '<div class="va-ticker" aria-label="Latest VA rule and policy updates">'
             '<a class="va-ticker__label" href="/va-updates.html"><span class="dot"></span><span class="txt">VA Updates</span></a>'
             '<div class="va-ticker__win"><div class="va-ticker__track">' + items + items +
-            '</div></div></div>')
+            '</div></div>' + PAUSE_BTN + '</div>')
 
 # ---------- run ----------
 try:

@@ -234,6 +234,7 @@ def build():
 <script type="application/ld+json">
 {schema}
 </script>
+<link rel="stylesheet" href="/theme.css">
 </head>
 <body>
 {NAV}

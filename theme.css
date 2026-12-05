@@ -1,0 +1,77 @@
+/*
+  Light theme for vareadyapp.com.
+
+  The site is dark by default. When the visitor's phone or computer is set to
+  light mode, these values replace the dark ones. Colors are the light column of
+  the app's DESIGN.md, so the site and the app match in both modes.
+
+  Loaded by every page right before </head>, after the page's own <style>, so the
+  :root values and the overrides below win. Dark mode needs nothing from here.
+
+  Gold rule (DESIGN.md): gold as a FILL stays #D9A621 with navy text on it. Gold as
+  TEXT, an icon or a link uses --gold-text, which is #8A6100 in light so it passes
+  4.5:1 on the light backgrounds.
+*/
+@media (prefers-color-scheme: light) {
+  :root {
+    /* homepage tokens */
+    --bg: #F3F5F9;
+    --s1: #FFFFFF;
+    --s2: #E8ECF3;
+    --t1: #0F1726;
+    --t2: #46526A;
+    --t3: #677089;
+    --sep: rgba(15, 23, 38, 0.10);
+    --good: #1B7343;
+    --warn: #8F5300;
+    --on-gold: #0F1726;
+    /* names the generated pages use */
+    --navy: #F3F5F9;
+    --navy2: #FFFFFF;
+    --card: #FFFFFF;
+    --white: #0F1726;
+    --tan: #46526A;
+    --gray: #677089;
+    --line: rgba(15, 23, 38, 0.10);
+    --green: #1B7343;
+    /* gold: fill stays, text darkens */
+    --gold: #D9A621;
+    --gold-text: #8A6100;
+  }
+
+  body { background: #F3F5F9; color: #0F1726; }
+  a { text-decoration-color: rgba(15, 23, 38, 0.35); }
+
+  /* hairlines and outlines that were white at low opacity */
+  .btn.ghost, #vsoFilter, #vsoNear, .entry .entry-links a,
+  select, input[type=number], input[type=date] { border-color: rgba(15, 23, 38, 0.22); }
+  footer, .notice, .result-cta, .bd td { border-color: rgba(15, 23, 38, 0.10); }
+
+  /* fields and result panels that were dark navy */
+  select, input[type=number], input[type=date], .result { background: #FFFFFF; color: #0F1726; }
+
+  /* text that was hard-coded white */
+  .crit-card figcaption strong, .crit-links a, .shot figcaption strong,
+  .shot-bp figcaption strong, table.dt td strong, .important, .nav-brand,
+  h2, h3 { color: #0F1726; }
+
+  /* homepage buttons */
+  .btn-gold:hover { background: #C99A1C; }
+  .btn-quiet:hover { background: #DDE2EB; }
+
+  /* phone and tablet frames keep their dark bezel; the outer edge needs a line on light */
+  .phone, .appshot { border-color: rgba(15, 23, 38, 0.14); }
+
+  /* the byline that carries an inline color */
+  .byline { color: #677089 !important; }
+
+  /* Board decision notes on condition pages */
+  :root { --muted: #677089; }
+
+  /* sticky "get the app" bar on Features and How-to pages */
+  .stickybar { background: rgba(255, 255, 255, 0.96); border-top-color: rgba(138, 97, 0, 0.45); }
+
+  /* status words: proposed rule, "generally no" */
+  .b-prop { color: #8F5300; }
+  .no { color: #B3261E; }
+}

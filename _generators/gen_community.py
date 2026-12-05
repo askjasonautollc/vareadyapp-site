@@ -263,7 +263,9 @@ PAGE = f'''<!DOCTYPE html>
 <meta name="description" content="{esc(desc)}">
 <meta name="author" content="JDL Software LLC">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#0a0f1a">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0f1a">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F3F5F9">
+<meta name="color-scheme" content="dark light">
 <link rel="canonical" href="{canon}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="VA Ready">
@@ -285,6 +287,7 @@ PAGE = f'''<!DOCTYPE html>
 <link rel="preload" as="image" href="{img_url(newest, "1600.webp")}" imagesrcset="{img_url(newest, "900.webp")} 900w, {img_url(newest, "1600.webp")} 1600w" imagesizes="(max-width:760px) 100vw, 716px">
 <script type="application/ld+json">{json.dumps(LD)}</script>
 <style>{CSS}</style>
+<link rel="stylesheet" href="/theme.css">
 </head>
 <body>
 {NAV}

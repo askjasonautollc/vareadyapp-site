@@ -171,7 +171,9 @@ def page(sc):
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Find a free accredited VSO in {esc(sn)} ({len(offs)} offices) | VA Ready</title>
 <meta name="description" content="{esc(desc)}">
-<meta name="robots" content="index, follow, max-image-preview:large"><meta name="theme-color" content="#0a0f1a">
+<meta name="robots" content="index, follow, max-image-preview:large"><meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0f1a">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F3F5F9">
+<meta name="color-scheme" content="dark light">
 <link rel="canonical" href="{canon}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="VA Ready">
 <meta property="og:title" content="Find a free accredited VSO in {esc(sn)}"><meta property="og:description" content="{esc(desc)}">
@@ -180,6 +182,7 @@ def page(sc):
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 {lds_html}
 <style>{CSS}</style>
+<link rel="stylesheet" href="/theme.css">
 </head>
 <body>
 {NAV}
@@ -270,7 +273,9 @@ def hub():
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>VSO near me: find a free, accredited VSO ({total:,} offices) | VA Ready</title>
 <meta name="description" content="{esc(desc)}">
-<meta name="robots" content="index, follow, max-image-preview:large"><meta name="theme-color" content="#0a0f1a">
+<meta name="robots" content="index, follow, max-image-preview:large"><meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0f1a">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F3F5F9">
+<meta name="color-scheme" content="dark light">
 <link rel="canonical" href="{canon}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="VA Ready">
 <meta property="og:title" content="Find a VSO near me: free accredited help"><meta property="og:description" content="{esc(desc)}">
@@ -281,6 +286,7 @@ def hub():
 <script type="application/ld+json">{json.dumps(il)}</script>
 <script type="application/ld+json">{json.dumps(faq_ld)}</script>
 <style>{CSS}</style>
+<link rel="stylesheet" href="/theme.css">
 </head>
 <body>
 {NAV}

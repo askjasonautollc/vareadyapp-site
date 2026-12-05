@@ -66,7 +66,9 @@ def head(title, desc, canon, ld_blocks):
 <title>{esc(title)} | VA Ready</title>
 <meta name="description" content="{esc(desc)}">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#0a0f1a">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0f1a">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F3F5F9">
+<meta name="color-scheme" content="dark light">
 <link rel="canonical" href="{canon}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="VA Ready">
@@ -79,6 +81,7 @@ def head(title, desc, canon, ld_blocks):
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 {lds}
 <style>{CSS}</style>
+<link rel="stylesheet" href="/theme.css">
 </head>
 <body>
 {NAV}

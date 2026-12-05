@@ -97,7 +97,9 @@ page=f"""<!DOCTYPE html>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Federal benefits for disabled veterans ({len(ROWS)} programs) | VA Ready</title>
 <meta name="description" content="{esc(desc)}">
-<meta name="robots" content="index, follow, max-image-preview:large"><meta name="theme-color" content="#0a0f1a">
+<meta name="robots" content="index, follow, max-image-preview:large"><meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0f1a">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F3F5F9">
+<meta name="color-scheme" content="dark light">
 <link rel="canonical" href="{canon}">
 <meta property="og:type" content="article"><meta property="og:site_name" content="VA Ready">
 <meta property="og:title" content="Federal benefits for disabled veterans"><meta property="og:description" content="{esc(desc)}">
@@ -106,6 +108,7 @@ page=f"""<!DOCTYPE html>
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 {lds_html}
 <style>{CSS}</style>
+<link rel="stylesheet" href="/theme.css">
 </head>
 <body>
 {NAV}

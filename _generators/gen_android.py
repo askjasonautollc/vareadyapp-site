@@ -107,7 +107,9 @@ page = f"""<!DOCTYPE html>
 <title>{esc(title)} | VA Ready</title>
 <meta name="description" content="{esc(desc)}">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#0a0f1a">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0f1a">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F3F5F9">
+<meta name="color-scheme" content="dark light">
 <link rel="canonical" href="{CANON}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="VA Ready">
@@ -121,6 +123,7 @@ page = f"""<!DOCTYPE html>
 {lds}
 {style}
 {extra}
+<link rel="stylesheet" href="/theme.css">
 </head>
 <body>
 {nav}
