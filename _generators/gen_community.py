@@ -287,7 +287,9 @@ PAGE = f'''<!DOCTYPE html>
 <link rel="preload" as="image" href="{img_url(newest, "1600.webp")}" imagesrcset="{img_url(newest, "900.webp")} 900w, {img_url(newest, "1600.webp")} 1600w" imagesizes="(max-width:760px) 100vw, 716px">
 <script type="application/ld+json">{json.dumps(LD)}</script>
 <style>{CSS}</style>
+<script src="/theme-init.js"></script>
 <link rel="stylesheet" href="/theme.css">
+<script defer src="/theme-toggle.js"></script>
 </head>
 <body>
 {NAV}

@@ -234,7 +234,9 @@ def build():
 <script type="application/ld+json">
 {schema}
 </script>
+<script src="/theme-init.js"></script>
 <link rel="stylesheet" href="/theme.css">
+<script defer src="/theme-toggle.js"></script>
 </head>
 <body>
 {NAV}

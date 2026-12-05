@@ -135,7 +135,9 @@ page = f"""<!DOCTYPE html>
 {lds}
 {style}
 {extra_css}
+<script src="/theme-init.js"></script>
 <link rel="stylesheet" href="/theme.css">
+<script defer src="/theme-toggle.js"></script>
 </head>
 <body>
 {nav}

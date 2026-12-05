@@ -1,77 +1,124 @@
 /*
-  Light theme for vareadyapp.com.
+  Light and dark mode for vareadyapp.com.
 
-  The site is dark by default. When the visitor's phone or computer is set to
-  light mode, these values replace the dark ones. Colors are the light column of
-  the app's DESIGN.md, so the site and the app match in both modes.
+  The site is dark by default. A small script in every page head sets
+  <html data-theme="light|dark"> before the page paints: the visitor's saved
+  choice from the switch in the top bar (theme-toggle.js), otherwise their
+  phone or computer setting. Light values are the light column of the app's
+  DESIGN.md, so the site and the app match in both modes.
 
-  Loaded by every page right before </head>, after the page's own <style>, so the
-  :root values and the overrides below win. Dark mode needs nothing from here.
+  Loaded right before </head>, after the page's own <style>. The variables use
+  html[data-theme] so they beat the page's :root values. The overrides use
+  :where(), which adds no specificity, so each one wins over the plain page rule
+  it replaces by coming later, and still loses to a more specific page rule.
 
-  Gold rule (DESIGN.md): gold as a FILL stays #D9A621 with navy text on it. Gold as
-  TEXT, an icon or a link uses --gold-text, which is #8A6100 in light so it passes
-  4.5:1 on the light backgrounds.
+  Gold rule (DESIGN.md): gold as a FILL stays #D9A621 with navy text on it. Gold
+  as TEXT, an icon or a link uses --gold-text, which is #8A6100 in light so it
+  passes 4.5:1 on the light backgrounds.
 */
-@media (prefers-color-scheme: light) {
-  :root {
-    /* homepage tokens */
-    --bg: #F3F5F9;
-    --s1: #FFFFFF;
-    --s2: #E8ECF3;
-    --t1: #0F1726;
-    --t2: #46526A;
-    --t3: #677089;
-    --sep: rgba(15, 23, 38, 0.10);
-    --good: #1B7343;
-    --warn: #8F5300;
-    --on-gold: #0F1726;
-    /* names the generated pages use */
-    --navy: #F3F5F9;
-    --navy2: #FFFFFF;
-    --card: #FFFFFF;
-    --white: #0F1726;
-    --tan: #46526A;
-    --gray: #677089;
-    --line: rgba(15, 23, 38, 0.10);
-    --green: #1B7343;
-    /* gold: fill stays, text darkens */
-    --gold: #D9A621;
-    --gold-text: #8A6100;
-  }
+html[data-theme="dark"] { color-scheme: dark; }
 
-  body { background: #F3F5F9; color: #0F1726; }
-  a { text-decoration-color: rgba(15, 23, 38, 0.35); }
+html[data-theme="light"] {
+  color-scheme: light;
+  /* homepage tokens */
+  --bg: #F3F5F9;
+  --s1: #FFFFFF;
+  --s2: #E8ECF3;
+  --t1: #0F1726;
+  --t2: #46526A;
+  --t3: #677089;
+  --sep: rgba(15, 23, 38, 0.10);
+  --good: #1B7343;
+  --warn: #8F5300;
+  --on-gold: #0F1726;
+  /* names the generated pages use */
+  --navy: #F3F5F9;
+  --navy2: #FFFFFF;
+  --card: #FFFFFF;
+  --white: #0F1726;
+  --tan: #46526A;
+  --gray: #677089;
+  --muted: #677089;
+  --line: rgba(15, 23, 38, 0.10);
+  --green: #1B7343;
+  /* gold: fill stays, text darkens */
+  --gold: #D9A621;
+  --gold-text: #8A6100;
+}
 
-  /* hairlines and outlines that were white at low opacity */
-  .btn.ghost, #vsoFilter, #vsoNear, .entry .entry-links a,
-  select, input[type=number], input[type=date] { border-color: rgba(15, 23, 38, 0.22); }
-  footer, .notice, .result-cta, .bd td { border-color: rgba(15, 23, 38, 0.10); }
+:where(html[data-theme="light"]) body { background: #F3F5F9; color: #0F1726; }
+:where(html[data-theme="light"]) a { text-decoration-color: rgba(15, 23, 38, 0.35); }
 
-  /* fields and result panels that were dark navy */
-  select, input[type=number], input[type=date], .result { background: #FFFFFF; color: #0F1726; }
+/* hairlines and outlines that were white at low opacity */
+:where(html[data-theme="light"]) .btn.ghost,
+:where(html[data-theme="light"]) #vsoFilter,
+:where(html[data-theme="light"]) #vsoNear,
+:where(html[data-theme="light"]) .entry .entry-links a,
+:where(html[data-theme="light"]) select,
+:where(html[data-theme="light"]) input[type=number],
+:where(html[data-theme="light"]) input[type=date] { border-color: rgba(15, 23, 38, 0.22); }
+:where(html[data-theme="light"]) footer,
+:where(html[data-theme="light"]) .notice,
+:where(html[data-theme="light"]) .result-cta,
+:where(html[data-theme="light"]) .bd td { border-color: rgba(15, 23, 38, 0.10); }
 
-  /* text that was hard-coded white */
-  .crit-card figcaption strong, .crit-links a, .shot figcaption strong,
-  .shot-bp figcaption strong, table.dt td strong, .important, .nav-brand,
-  h2, h3 { color: #0F1726; }
+/* fields and result panels that were dark navy */
+:where(html[data-theme="light"]) select,
+:where(html[data-theme="light"]) input[type=number],
+:where(html[data-theme="light"]) input[type=date],
+:where(html[data-theme="light"]) .result { background: #FFFFFF; color: #0F1726; }
 
-  /* homepage buttons */
-  .btn-gold:hover { background: #C99A1C; }
-  .btn-quiet:hover { background: #DDE2EB; }
+/* text that was hard-coded white */
+:where(html[data-theme="light"]) .crit-card figcaption strong,
+:where(html[data-theme="light"]) .crit-links a,
+:where(html[data-theme="light"]) .shot figcaption strong,
+:where(html[data-theme="light"]) .shot-bp figcaption strong,
+:where(html[data-theme="light"]) table.dt td strong,
+:where(html[data-theme="light"]) .important,
+:where(html[data-theme="light"]) .nav-brand,
+:where(html[data-theme="light"]) h2,
+:where(html[data-theme="light"]) h3 { color: #0F1726; }
 
-  /* phone and tablet frames keep their dark bezel; the outer edge needs a line on light */
-  .phone, .appshot { border-color: rgba(15, 23, 38, 0.14); }
+/* homepage buttons */
+:where(html[data-theme="light"]) .btn-gold:hover { background: #C99A1C; }
+:where(html[data-theme="light"]) .btn-quiet:hover { background: #DDE2EB; }
 
-  /* the byline that carries an inline color */
-  .byline { color: #677089 !important; }
+/* phone and tablet frames keep their dark bezel; the outer edge needs a line on light */
+:where(html[data-theme="light"]) .phone,
+:where(html[data-theme="light"]) .appshot { border-color: rgba(15, 23, 38, 0.14); }
 
-  /* Board decision notes on condition pages */
-  :root { --muted: #677089; }
+/* the byline that carries an inline color */
+:where(html[data-theme="light"]) .byline { color: #677089 !important; }
 
-  /* sticky "get the app" bar on Features and How-to pages */
-  .stickybar { background: rgba(255, 255, 255, 0.96); border-top-color: rgba(138, 97, 0, 0.45); }
+/* sticky "get the app" bar on Features and How-to pages */
+:where(html[data-theme="light"]) .stickybar { background: rgba(255, 255, 255, 0.96); border-top-color: rgba(138, 97, 0, 0.45); }
 
-  /* status words: proposed rule, "generally no" */
-  .b-prop { color: #8F5300; }
-  .no { color: #B3261E; }
+/* status words: proposed rule, "generally no" */
+:where(html[data-theme="light"]) .b-prop { color: #8F5300; }
+:where(html[data-theme="light"]) .no { color: #B3261E; }
+
+/* the light/dark switch in the top bar (added by theme-toggle.js) */
+.theme-toggle {
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+  width: 44px; height: 44px; margin-left: auto; margin-right: 6px; padding: 0;
+  border: 0; border-radius: 10px; background: transparent; cursor: pointer;
+  color: var(--t2, var(--tan, #c8bda5));
+}
+.theme-toggle:hover { background: rgba(127, 127, 127, 0.16); color: var(--t1, var(--white, #fff)); }
+.theme-toggle:active { background: rgba(127, 127, 127, 0.26); }
+.theme-toggle:focus-visible { outline: 2px solid var(--gold-text, var(--gold, #d9a621)); outline-offset: 2px; }
+.theme-toggle svg { width: 20px; height: 20px; }
+
+/* Every page except the homepage shows its links in one row above 1100px, 16px
+   apart. The switch needs about 50px of that row, so the links move a little
+   closer there. (The homepage spaces its links with gap and has room to spare.) */
+@media (min-width: 1101px) {
+  nav:has(> a.nav-brand) .nav-links a { margin-left: 6px; }
+  /* the calculator-style pages also pad each link 8px a side */
+  nav:has(> a.nav-brand):has(.nav-burger) .nav-links a:not(.nav-cta) { padding-left: 5px; padding-right: 5px; }
+}
+
+/* Calculator-style pages between 1101px and 1160px: a little tighter still. */
+@media (min-width: 1101px) and (max-width: 1160px) {
+  nav:has(> a.nav-brand):has(.nav-burger) .nav-links a:not(.nav-cta) { padding-left: 2px; padding-right: 2px; }
 }

@@ -133,7 +133,9 @@ PAGE = f'''<!DOCTYPE html>
 <script type="application/ld+json">{json.dumps(bc)}</script>
 <script type="application/ld+json">{json.dumps(aboutpage)}</script>
 <style>{CSS}</style>
+<script src="/theme-init.js"></script>
 <link rel="stylesheet" href="/theme.css">
+<script defer src="/theme-toggle.js"></script>
 </head>
 <body>
 {NAV}

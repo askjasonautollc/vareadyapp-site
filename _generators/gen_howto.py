@@ -403,7 +403,9 @@ def head(title, desc, canon, lds, og_type="article", ogimg="https://vareadyapp.c
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 {ld}
 <style>{CSS}</style>
+<script src="/theme-init.js"></script>
 <link rel="stylesheet" href="/theme.css">
+<script defer src="/theme-toggle.js"></script>
 </head>
 <body>
 {NAV}

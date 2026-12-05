@@ -183,7 +183,9 @@ def page(slug, h1, lede, matches):
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 {lds_html}
 <style>{CSS}</style>
+<script src="/theme-init.js"></script>
 <link rel="stylesheet" href="/theme.css">
+<script defer src="/theme-toggle.js"></script>
 </head>
 <body>
 {NAV}
@@ -246,7 +248,9 @@ def hub():
 <script type="application/ld+json">{json.dumps(bc)}</script>
 <script type="application/ld+json">{json.dumps(items)}</script>
 <style>{CSS}</style>
+<script src="/theme-init.js"></script>
 <link rel="stylesheet" href="/theme.css">
+<script defer src="/theme-toggle.js"></script>
 </head>
 <body>
 {NAV}

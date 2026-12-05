@@ -81,7 +81,9 @@ def head(title, desc, canon, ld_blocks):
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 {lds}
 <style>{CSS}</style>
+<script src="/theme-init.js"></script>
 <link rel="stylesheet" href="/theme.css">
+<script defer src="/theme-toggle.js"></script>
 </head>
 <body>
 {NAV}

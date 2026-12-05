@@ -215,7 +215,9 @@ def post_page(p, related):
 <script type="application/ld+json">{breadcrumb}</script>
 <script type="application/ld+json">{article_ld}</script>
 <style>{CSS}</style>
+<script src="/theme-init.js"></script>
 <link rel="stylesheet" href="/theme.css">
+<script defer src="/theme-toggle.js"></script>
 </head>
 <body>
 {NAV}
@@ -283,7 +285,9 @@ def index_page():
 <script type="application/ld+json">{breadcrumb}</script>
 <script type="application/ld+json">{blog_ld}</script>
 <style>{CSS}</style>
+<script src="/theme-init.js"></script>
 <link rel="stylesheet" href="/theme.css">
+<script defer src="/theme-toggle.js"></script>
 </head>
 <body>
 {NAV}

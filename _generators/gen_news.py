@@ -134,7 +134,9 @@ def updates_page(docs, generated):
 <script type="application/ld+json">{breadcrumb}</script>
 <script type="application/ld+json">{collection}</script>
 <style>{CSS}</style>
+<script src="/theme-init.js"></script>
 <link rel="stylesheet" href="/theme.css">
+<script defer src="/theme-toggle.js"></script>
 </head>
 <body>
 {NAV}
