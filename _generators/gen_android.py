@@ -63,7 +63,7 @@ faqs = [
  ("Is there a VA disability calculator app for Android?",
   "Yes. Vet Ready on Google Play calculates your combined VA disability rating with the VA's own math, including the bilateral factor, and shows your estimated monthly pay. The calculator is free."),
  ("Does Vet Ready cost anything?",
-  "The download is free, with no account. Pro is billed through Google Play: $8.99 a month, $69.99 a year, or $89.99 once."),
+  "The download is free, with no account. Pro is billed through Google Play: $8.99 a month, $39.99 a year, or $89.99 once."),
  ("Which Android versions does Vet Ready support?",
   "Android 8.0 or later, on phones and tablets."),
  ("Where is my claim data stored?",
@@ -141,7 +141,7 @@ page = f"""<!DOCTYPE html>
         {feat}
         <h2>Free and Pro</h2>
         <div class="tbl-wrap"><table class="pt"><thead><tr><th>Free</th><th>Pro</th></tr></thead><tbody>{rows}</tbody></table></div>
-        <p>Pro is billed through Google Play: $8.99 a month, $69.99 a year, or $89.99 once.</p>
+        <p>Pro is billed through Google Play: $8.99 a month, $39.99 a year, or $89.99 once.</p>
         <h2>Your data stays on your phone</h2>
         <p>Vet Ready has no account. Your claim, documents and notes live on your phone, and you can back them up to a file you choose, documents included. A backup made on Android restores in VA Ready on iPhone, iPad, Mac or Windows.</p>
         <h2>Questions</h2>
